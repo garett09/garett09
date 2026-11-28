@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Q&amp;A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more &lpar;Joel Khalili/Wired&rpar;](https://www.techmeme.com/261128/p6#a261128p6)
- - [Amazon&#39;s $149 AirPods Pro 3 deal has been extended to Cyber Monday](https://appleinsider.com/articles/26/11/28/amazons-149-airpods-pro-3-deal-has-been-extended-to-cyber-monday?utm_source=rss)
- - [17 Best Buy Black Friday Deals on Hot Tech &lpar;2026&rpar;: Up to 65% Off](https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/)<!-- TECH:END -->
+ - [The 30 Very Best Amazon Black Friday Deals &lpar;2026&rpar;: Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
+ - [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/)
+ - [Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program &lpar;Washington Post&rpar;](https://www.techmeme.com/261128/p10#a261128p10)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
