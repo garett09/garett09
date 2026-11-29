@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The best Cyber Monday deals on our favorite smart home gear](https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday)
- - [I Found the Best Black Friday Streaming Deals &lpar;2026&rpar;: Apple TV, Disney, HBO Max](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/)
- - [Roku’s first OLED TV is $400 off for Black Friday](https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956/)<!-- TECH:END -->
+ - [21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&#39;s Steve Weis was among the first to share the news &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261129/p15#a261129p15)
+ - [Last Call for Black Friday iPad Deals &lpar;2026&rpar;: Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
+ - [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
