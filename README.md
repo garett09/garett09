@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The 30 Very Best Amazon Black Friday Deals &lpar;2026&rpar;: Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
- - [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/)
- - [Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program &lpar;Washington Post&rpar;](https://www.techmeme.com/261128/p10#a261128p10)<!-- TECH:END -->
+ - [India&#39;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch &lpar;Simon Sharwood/The Register&rpar;](https://www.techmeme.com/261128/p13#a261128p13)
+ - [UK&#39;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised &lpar;Nadeem Badshah/The Guardian&rpar;](https://www.techmeme.com/261128/p12#a261128p12)
+ - [Frontier LLMs&#39; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive &lpar;Simon Willison/Simon Willison&#39;s Weblog&rpar;](https://www.techmeme.com/261128/p11#a261128p11)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
