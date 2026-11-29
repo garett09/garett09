@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Still asleep after the sleepover](http://9gag.com/gag/aAQRLx2)
+ - 🚖 [A guy asked her to say the letter A a hundred times.](http://9gag.com/gag/aGLYq75)
  - 🚯 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - 🚯 [Anyone remember her?](http://9gag.com/gag/az5gv4K)<!-- MEMES:END -->
+ - 🚯 [We don&#39;t have a gun problem](http://9gag.com/gag/aLLR3mV)<!-- MEMES:END -->
 
 --- 
 
