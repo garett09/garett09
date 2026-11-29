@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [A guy asked her to say the letter A a hundred times.](http://9gag.com/gag/aGLYq75)
- - 🚯 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - 🚯 [We don&#39;t have a gun problem](http://9gag.com/gag/aLLR3mV)<!-- MEMES:END -->
+ - 🚖 [When vocabulary is mandatory, is it free speech?](http://9gag.com/gag/a3GPgb1)
+ - 🚯 [Guy knows](http://9gag.com/gag/aO2KOW3)
+ - 🚯 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)<!-- MEMES:END -->
 
 --- 
 
