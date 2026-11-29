@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [When vocabulary is mandatory, is it free speech?](http://9gag.com/gag/a3GPgb1)
- - 🚯 [Guy knows](http://9gag.com/gag/aO2KOW3)
- - 🚯 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)<!-- MEMES:END -->
+ - 🚖 [Actually](http://9gag.com/gag/a78Lg4L)
+ - 🚯 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
+ - 🚯 [Actually](http://9gag.com/gag/a78Lg4L)<!-- MEMES:END -->
 
 --- 
 
