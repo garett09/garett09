@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [India&#39;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch &lpar;Simon Sharwood/The Register&rpar;](https://www.techmeme.com/261128/p13#a261128p13)
- - [UK&#39;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised &lpar;Nadeem Badshah/The Guardian&rpar;](https://www.techmeme.com/261128/p12#a261128p12)
- - [Frontier LLMs&#39; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive &lpar;Simon Willison/Simon Willison&#39;s Weblog&rpar;](https://www.techmeme.com/261128/p11#a261128p11)<!-- TECH:END -->
+ - [The best Cyber Monday deals on our favorite smart home gear](https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday)
+ - [I Found the Best Black Friday Streaming Deals &lpar;2026&rpar;: Apple TV, Disney, HBO Max](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/)
+ - [Roku’s first OLED TV is $400 off for Black Friday](https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
