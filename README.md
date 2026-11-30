@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [A grown woman](http://9gag.com/gag/a8ALNB6)
- - 🚯 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
- - 🚯 [So dumb](http://9gag.com/gag/aBZR5K2)<!-- MEMES:END -->
+ - 🚖 [Quick maths](http://9gag.com/gag/aO2K5gD)
+ - 🚯 [The Chronicles of Diarrhea](http://9gag.com/gag/aWpQ5zZ)
+ - 🚯 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
 
 --- 
 
