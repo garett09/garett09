@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&#39;s Steve Weis was among the first to share the news &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261129/p15#a261129p15)
- - [Last Call for Black Friday iPad Deals &lpar;2026&rpar;: Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
- - [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)<!-- TECH:END -->
+ - [Apple&#39;s 1TB M6 MacBook Pro plunges to $1,599, save $420 on Cyber Monday](https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday?utm_source=rss)
+ - [Samsung could be preparing an AI makeover for Good Lock, starting with the Quick Panel](https://www.androidauthority.com/samsung-good-lock-ai-quick-panel-3741104/)
+ - [Amazon&#39;s $599 MacBook Neo deal ends on Cyber Monday](https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
