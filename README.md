@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple&#39;s 1TB M6 MacBook Pro plunges to $1,599, save $420 on Cyber Monday](https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday?utm_source=rss)
- - [Samsung could be preparing an AI makeover for Good Lock, starting with the Quick Panel](https://www.androidauthority.com/samsung-good-lock-ai-quick-panel-3741104/)
- - [Amazon&#39;s $599 MacBook Neo deal ends on Cyber Monday](https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss)<!-- TECH:END -->
+ - [Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261130/p34#a261130p34)
+ - [At just $249, Beats 360 are a great Cyber Monday alternative to AirPods Max 2](https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2?utm_source=rss)
+ - [Bowers &amp; Wilkins Px8 S2 headphones drop to a record-low $679](https://www.androidauthority.com/bowers-wilkins-px8-s2-deal-3741379/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
