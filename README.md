@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261130/p34#a261130p34)
- - [At just $249, Beats 360 are a great Cyber Monday alternative to AirPods Max 2](https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2?utm_source=rss)
- - [Bowers &amp; Wilkins Px8 S2 headphones drop to a record-low $679](https://www.androidauthority.com/bowers-wilkins-px8-s2-deal-3741379/)<!-- TECH:END -->
+ - [London-based Aries Global, which acquires enterprise software companies and enhances them with AI, raised $500M from General Catalyst &lpar;Yazhou Sun/Bloomberg&rpar;](https://www.techmeme.com/261201/p5#a261201p5)
+ - [Over 40 AI firms opened or announced offices in Singapore in 2026 with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office &lpar;Bloomberg&rpar;](https://www.techmeme.com/261201/p4#a261201p4)
+ - [One of the best PS2 emulators on Android just copied the PS2’s UI](https://www.androidauthority.com/armsx2-ps2-mode-emulator-3741558/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
