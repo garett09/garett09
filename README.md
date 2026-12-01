@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Quick maths](http://9gag.com/gag/aO2K5gD)
- - 🚯 [The Chronicles of Diarrhea](http://9gag.com/gag/aWpQ5zZ)
+ - 🚖 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
+ - 🚯 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
  - 🚯 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
 
 --- 
