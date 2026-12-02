@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [London-based Aries Global, which acquires enterprise software companies and enhances them with AI, raised $500M from General Catalyst &lpar;Yazhou Sun/Bloomberg&rpar;](https://www.techmeme.com/261201/p5#a261201p5)
- - [Over 40 AI firms opened or announced offices in Singapore in 2026 with ~50% from the US and ~20% from Europe; most US firms chose it as their first Asian office &lpar;Bloomberg&rpar;](https://www.techmeme.com/261201/p4#a261201p4)
- - [One of the best PS2 emulators on Android just copied the PS2’s UI](https://www.androidauthority.com/armsx2-ps2-mode-emulator-3741558/)<!-- TECH:END -->
+ - [Home Assistant just made a big integration change, and it could mean faster fixes](https://www.androidauthority.com/home-assistant-integrations-marketplace-3742123/)
+ - [Someone just brought the iPhone version of No Man’s Sky to Android](https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070/)
+ - [Google is working on offline chat access and queued voice prompts for Gemini](https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
