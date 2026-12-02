@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - 🚯 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
+ - 🚖 [The human . In police](http://9gag.com/gag/ae4j8Ob)
+ - 🚯 [In the hand](http://9gag.com/gag/aAQR9Ag)
  - 🚯 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
 
 --- 
