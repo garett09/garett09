@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [The human . In police](http://9gag.com/gag/ae4j8Ob)
- - 🚯 [In the hand](http://9gag.com/gag/aAQR9Ag)
- - 🚯 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
+ - 🚖 [Excuse Me, What?!](http://9gag.com/gag/ayq7Gwb)
+ - 🚯 [Hmm](http://9gag.com/gag/a3GPmV5)
+ - 🚯 [Maybe](http://9gag.com/gag/aK1wRdW)<!-- MEMES:END -->
 
 --- 
 
