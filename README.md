@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Home Assistant just made a big integration change, and it could mean faster fixes](https://www.androidauthority.com/home-assistant-integrations-marketplace-3742123/)
- - [Someone just brought the iPhone version of No Man’s Sky to Android](https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070/)
- - [Google is working on offline chat access and queued voice prompts for Gemini](https://www.androidauthority.com/gemini-offline-chats-voice-prompts-apk-teardown-3741996/)<!-- TECH:END -->
+ - [Snap Specs review: the $2,195 AR glasses have a distinctive self-contained design, but the hardware and display are flawed and the battery life is lackluster &lpar;Chris Welch/Bloomberg&rpar;](https://www.techmeme.com/261203/p30#a261203p30)
+ - [Amazon&#39;s $1,049 M5 MacBook Air deal is back for December](https://appleinsider.com/articles/26/12/03/amazons-1049-m5-macbook-air-deal-is-back-for-december?utm_source=rss)
+ - [Docs: Chinese company Chang Guang used 16 Nvidia A800 GPUs to train an AI model that analyzes Jilin-1 satellite imagery; Iran bought a Jilin-1 satellite in 2024 &lpar;CNBC&rpar;](https://www.techmeme.com/261203/p29#a261203p29)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
