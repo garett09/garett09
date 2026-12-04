@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Justin Bieber is launching $25 USB-C wired earbuds](https://www.androidauthority.com/justin-bieber-wired-earbuds-3742961/)
- - [Google Phone could soon let you create personalized Calling Cards with Nano Banana](https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/)
- - [Verizon is giving away gift cards, VIP vacations, and more through Shine this December](https://www.androidauthority.com/verizon-shine-holiday-rewards-3742926/)<!-- TECH:END -->
+ - [Google Chrome’s three-dot menu revamp is here, but the best change is still missing](https://www.androidauthority.com/google-chrome-three-dot-menu-redesign-rollout-3743099/)
+ - [DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame](https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/)
+ - [Internal memo: OpenAI plans to shift from user numbers to &quot;time-discounted revenue&quot; as its north star ahead of its IPO, asks staff to focus on growing revenue &lpar;Bloomberg&rpar;](https://www.techmeme.com/261204/p29#a261204p29)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
