@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Excuse Me, What?!](http://9gag.com/gag/ayq7Gwb)
- - 🚯 [Hmm](http://9gag.com/gag/a3GPmV5)
+ - 🚖 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
+ - 🚯 [Santa is early this year](http://9gag.com/gag/aGLYWGw)
  - 🚯 [Maybe](http://9gag.com/gag/aK1wRdW)<!-- MEMES:END -->
 
 --- 
