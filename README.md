@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
- - 🚯 [Santa is early this year](http://9gag.com/gag/aGLYWGw)
- - 🚯 [Maybe](http://9gag.com/gag/aK1wRdW)<!-- MEMES:END -->
+ - 🚖 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)
+ - 🚯 [The finished move](http://9gag.com/gag/aNLrxK6)
+ - 🚯 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)<!-- MEMES:END -->
 
 --- 
 
