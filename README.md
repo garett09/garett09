@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [macOS Private Folders tells you how much you risk if you grant access to AI apps](https://appleinsider.com/articles/26/12/05/macos-private-folders-tells-you-how-much-you-risk-if-you-grant-access-to-ai-apps?utm_source=rss)
- - [Vagueposting Is Fueling AI-Related Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)
- - [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)<!-- TECH:END -->
+ - [Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p15#a261205p15)
+ - [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+ - [Apple supplier Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
