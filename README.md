@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)
- - 🚯 [The finished move](http://9gag.com/gag/aNLrxK6)
- - 🚯 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)<!-- MEMES:END -->
+ - 🚖 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
+ - 🚯 [The audacity](http://9gag.com/gag/aBZRqvx)
+ - 🚯 [The finished move](http://9gag.com/gag/aNLrxK6)<!-- MEMES:END -->
 
 --- 
 
