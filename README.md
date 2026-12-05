@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
- - 🚯 [The finished move](http://9gag.com/gag/aNLrxK6)
+ - 🚖 [First this then HIMARS on Kursk xD](http://9gag.com/gag/aXL08mV)
+ - 🚯 [Bold move, son.](http://9gag.com/gag/a0o8ARB)
  - 🚯 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)<!-- MEMES:END -->
 
 --- 
