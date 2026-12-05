@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
- - 🚯 [The audacity](http://9gag.com/gag/aBZRqvx)
- - 🚯 [The finished move](http://9gag.com/gag/aNLrxK6)<!-- MEMES:END -->
+ - 🚯 [The finished move](http://9gag.com/gag/aNLrxK6)
+ - 🚯 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)<!-- MEMES:END -->
 
 --- 
 
