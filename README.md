@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)
- - 🚯 [You don\u2019t get it, do you?](http://9gag.com/gag/a0o8mrL)
+ - 🚖 [Couple got in a dangerous encounter](http://9gag.com/gag/a4n4prp)
+ - 🚯 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
  - 🚯 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)<!-- MEMES:END -->
 
 --- 
