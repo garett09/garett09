@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review)
- - [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many)
- - [How a now-fired CTO of Float used Claude in a plot to steal the Danish startup&#39;s entire codebase, highlighting how AI tools could supercharge insider threats &lpar;Bloomberg&rpar;](https://www.techmeme.com/261206/p6#a261206p6)<!-- TECH:END -->
+ - [AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &lpar;Satya Nadella/sn scratchpad&rpar;](https://www.techmeme.com/261206/p13#a261206p13)
+ - [Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research &lpar;Raphael Satter/Reuters&rpar;](https://www.techmeme.com/261206/p12#a261206p12)
+ - [Sunday Reboot: Encryption, AI, and the heat death of the universe](https://appleinsider.com/articles/26/12/06/sunday-reboot-encryption-ai-and-the-heat-death-of-the-universe?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
