@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [First this then HIMARS on Kursk xD](http://9gag.com/gag/aXL08mV)
- - 🚯 [Bold move, son.](http://9gag.com/gag/a0o8ARB)
- - 🚯 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)<!-- MEMES:END -->
+ - 🚖 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)
+ - 🚯 [You don\u2019t get it, do you?](http://9gag.com/gag/a0o8mrL)
+ - 🚯 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)<!-- MEMES:END -->
 
 --- 
 
