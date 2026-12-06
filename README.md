@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p15#a261205p15)
- - [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
- - [Apple supplier Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)<!-- TECH:END -->
+ - [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review)
+ - [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many)
+ - [How a now-fired CTO of Float used Claude in a plot to steal the Danish startup&#39;s entire codebase, highlighting how AI tools could supercharge insider threats &lpar;Bloomberg&rpar;](https://www.techmeme.com/261206/p6#a261206p6)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
