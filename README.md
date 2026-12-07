@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 🚯 [The Houthis struck the Faisaliah Tower in Riyadh.](http://9gag.com/gag/a0o9v3Q)
+ - 🚖 [New York City parking problems](http://9gag.com/gag/aEMwvqe)
+ - 🚯 [Same](http://9gag.com/gag/a8AWLp3)
  - 🚯 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
 
 --- 
