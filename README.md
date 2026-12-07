@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &lpar;Satya Nadella/sn scratchpad&rpar;](https://www.techmeme.com/261206/p13#a261206p13)
- - [Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research &lpar;Raphael Satter/Reuters&rpar;](https://www.techmeme.com/261206/p12#a261206p12)
- - [Sunday Reboot: Encryption, AI, and the heat death of the universe](https://appleinsider.com/articles/26/12/06/sunday-reboot-encryption-ai-and-the-heat-death-of-the-universe?utm_source=rss)<!-- TECH:END -->
+ - [Analysis: SoftBank&#39;s credit risk hits its highest level since 2009 as OpenAI&#39;s slowing revenue growth raises concerns about its ability to recoup big AI bets &lpar;Takahiko Hyuga/Bloomberg&rpar;](https://www.techmeme.com/261207/p2#a261207p2)
+ - [Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&#39;s stock fell ~20% in a week &lpar;Jason Shubnell/The Block&rpar;](https://www.techmeme.com/261207/p1#a261207p1)
+ - [Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation &lpar;Nick Lichtenberg/Fortune&rpar;](https://www.techmeme.com/261206/p22#a261206p22)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
