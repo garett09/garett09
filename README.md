@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Analysis: SoftBank&#39;s credit risk hits its highest level since 2009 as OpenAI&#39;s slowing revenue growth raises concerns about its ability to recoup big AI bets &lpar;Takahiko Hyuga/Bloomberg&rpar;](https://www.techmeme.com/261207/p2#a261207p2)
- - [Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&#39;s stock fell ~20% in a week &lpar;Jason Shubnell/The Block&rpar;](https://www.techmeme.com/261207/p1#a261207p1)
- - [Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation &lpar;Nick Lichtenberg/Fortune&rpar;](https://www.techmeme.com/261206/p22#a261206p22)<!-- TECH:END -->
+ - [Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers&#39; Chase cards to make purchases on their behalf &lpar;Yueqi Yang/The Information&rpar;](https://www.techmeme.com/261207/p50#a261207p50)
+ - [Amazon’s Fire HD 8 tablet drops to $54.99 with 45% off](https://www.androidauthority.com/fire-hd-8-tablet-amazon-deal-2-3743619/)
+ - [New &#39;Managed Financing&#39; can lock down apps on your iPhone if you don&#39;t pay](https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
