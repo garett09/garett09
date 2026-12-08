@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers&#39; Chase cards to make purchases on their behalf &lpar;Yueqi Yang/The Information&rpar;](https://www.techmeme.com/261207/p50#a261207p50)
- - [Amazon’s Fire HD 8 tablet drops to $54.99 with 45% off](https://www.androidauthority.com/fire-hd-8-tablet-amazon-deal-2-3743619/)
- - [New &#39;Managed Financing&#39; can lock down apps on your iPhone if you don&#39;t pay](https://appleinsider.com/articles/26/12/07/new-managed-financing-can-shut-down-your-iphone-if-you-dont-pay?utm_source=rss)<!-- TECH:END -->
+ - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
+ - [The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade](https://www.androidauthority.com/samsung-galaxy-s27-series-fcc-3743812/)
+ - [Google officially ends software support for the Pixel 6 and Pixel 6 Pro](https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
