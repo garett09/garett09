@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [New York City parking problems](http://9gag.com/gag/aEMwvqe)
- - 🚯 [Same](http://9gag.com/gag/a8AWLp3)
- - 🚯 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
+ - 🚖 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)
+ - 🚯 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - 🚯 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)<!-- MEMES:END -->
 
 --- 
 
