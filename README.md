@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/)
- - [The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade](https://www.androidauthority.com/samsung-galaxy-s27-series-fcc-3743812/)
- - [Google officially ends software support for the Pixel 6 and Pixel 6 Pro](https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/)<!-- TECH:END -->
+ - [Microsoft&#39;s December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI&#39;s Daybreak models &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261208/p54#a261208p54)
+ - [Skydance&amp;#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
+ - [Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p53#a261208p53)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
