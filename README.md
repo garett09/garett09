@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Microsoft&#39;s December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI&#39;s Daybreak models &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261208/p54#a261208p54)
- - [Skydance&amp;#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
- - [Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling &lpar;Bloomberg&rpar;](https://www.techmeme.com/261208/p53#a261208p53)<!-- TECH:END -->
+ - [GrapheneOS Messaging app picks up a handful of fixes, plus some love for foldables and Pixel Tablet](https://www.androidauthority.com/grapheneos-messaging-app-update-3744395/)
+ - [Google Photos could soon bring Ask Photos to images you haven’t backed up yet](https://www.androidauthority.com/google-photos-ask-photos-back-up-apk-teardown-3744355/)
+ - [Is Cloudflare hacked? What we actually know about the viral breach claims](https://www.androidauthority.com/cloudflare-hacked-viral-claims-3744377/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
