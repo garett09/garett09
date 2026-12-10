@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [GrapheneOS Messaging app picks up a handful of fixes, plus some love for foldables and Pixel Tablet](https://www.androidauthority.com/grapheneos-messaging-app-update-3744395/)
- - [Google Photos could soon bring Ask Photos to images you haven’t backed up yet](https://www.androidauthority.com/google-photos-ask-photos-back-up-apk-teardown-3744355/)
- - [Is Cloudflare hacked? What we actually know about the viral breach claims](https://www.androidauthority.com/cloudflare-hacked-viral-claims-3744377/)<!-- TECH:END -->
+ - [AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued at $2.75B last year &lpar;Stephen Council/Business Insider&rpar;](https://www.techmeme.com/261209/p55#a261209p55)
+ - [10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines &quot;could be material&quot; &lpar;Wired&rpar;](https://www.techmeme.com/261209/p54#a261209p54)
+ - [Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing &lpar;Brody Ford/Bloomberg&rpar;](https://www.techmeme.com/261209/p53#a261209p53)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
