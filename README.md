@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 🚯 [\ud83d\udda4Ana de Armas ni her 20\u2019s in her 40\u2019s\ud83d\udda4](http://9gag.com/gag/aAQYrRg)
- - 🚯 [1 year old kid ran into his swinging hand](http://9gag.com/gag/a3GYdmQ)<!-- MEMES:END -->
+ - 🚯 [Title](http://9gag.com/gag/aqRmNVM)
+ - 🚯 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
 
 --- 
 
