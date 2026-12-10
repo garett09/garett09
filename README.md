@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [AI startup Magic says it laid off about a third of its staff and turned down a $10B valuation to pivot to alignment research; it was valued at $2.75B last year &lpar;Stephen Council/Business Insider&rpar;](https://www.techmeme.com/261209/p55#a261209p55)
- - [10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines &quot;could be material&quot; &lpar;Wired&rpar;](https://www.techmeme.com/261209/p54#a261209p54)
- - [Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing &lpar;Brody Ford/Bloomberg&rpar;](https://www.techmeme.com/261209/p53#a261209p53)<!-- TECH:END -->
+ - [Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket](https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/)
+ - [YouTube launches dedicated books hub that includes free audiobooks](https://www.androidauthority.com/youtube-books-hub-3745387/)
+ - [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
