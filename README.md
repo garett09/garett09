@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket](https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/)
- - [YouTube launches dedicated books hub that includes free audiobooks](https://www.androidauthority.com/youtube-books-hub-3745387/)
- - [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)<!-- TECH:END -->
+ - [Discord Phoenix ditches Electron for Rust](https://appleinsider.com/articles/26/12/11/discord-phoenix-ditches-electron-for-rust?utm_source=rss)
+ - [This free and open-source app lets you use your Galaxy Watch 7 with an iPhone](https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/)
+ - [A survey of 5,000 Europeans in six countries shows 52% support Tesla&#39;s self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout &lpar;Reuters&rpar;](https://www.techmeme.com/261211/p9#a261211p9)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
