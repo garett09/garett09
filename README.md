@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Go sports girl !!](http://9gag.com/gag/amWX8bo)
- - 🚯 [Go sports girl !!](http://9gag.com/gag/amWX8bo)
- - 🚯 [Go sports girl !!](http://9gag.com/gag/amWX8bo)<!-- MEMES:END -->
+ - 🚖 [Age is just..](http://9gag.com/gag/arWpKA7)
+ - 🚯 [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
+ - 🚯 [Age is just..](http://9gag.com/gag/arWpKA7)<!-- MEMES:END -->
 
 --- 
 
