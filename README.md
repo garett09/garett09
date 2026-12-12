@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Age is just..](http://9gag.com/gag/arWpKA7)
- - 🚯 [Foreigner didn&#39;t understand the rule of UK.](http://9gag.com/gag/a6DwyXN)
- - 🚯 [Age is just..](http://9gag.com/gag/arWpKA7)<!-- MEMES:END -->
+ - 🚖 [Dirty old trick](http://9gag.com/gag/aXLbwKD)
+ - 🚯 [Customer states rattling noise in exhaust...](http://9gag.com/gag/avW0n3n)
+ - 🚯 [Dirty old trick](http://9gag.com/gag/aXLbwKD)<!-- MEMES:END -->
 
 --- 
 
