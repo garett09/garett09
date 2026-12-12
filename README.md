@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Discord Phoenix ditches Electron for Rust](https://appleinsider.com/articles/26/12/11/discord-phoenix-ditches-electron-for-rust?utm_source=rss)
- - [This free and open-source app lets you use your Galaxy Watch 7 with an iPhone](https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/)
- - [A survey of 5,000 Europeans in six countries shows 52% support Tesla&#39;s self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout &lpar;Reuters&rpar;](https://www.techmeme.com/261211/p9#a261211p9)<!-- TECH:END -->
+ - [Texas&#39; grid operator: 286 of 429 data center projects seeking grid connections don&#39;t yet have a customer; it is delaying 18 projects totaling 11GW of demand &lpar;Naureen S Malik/Bloomberg&rpar;](https://www.techmeme.com/261212/p10#a261212p10)
+ - [Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium&#39;s financial performance in 2027-2029 &lpar;Ali Azhar/HPCwire&rpar;](https://www.techmeme.com/261212/p9#a261212p9)
+ - [Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock &lpar;Meir Orbach/CTech&rpar;](https://www.techmeme.com/261212/p8#a261212p8)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
