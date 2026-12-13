@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Texas&#39; grid operator: 286 of 429 data center projects seeking grid connections don&#39;t yet have a customer; it is delaying 18 projects totaling 11GW of demand &lpar;Naureen S Malik/Bloomberg&rpar;](https://www.techmeme.com/261212/p10#a261212p10)
- - [Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium&#39;s financial performance in 2027-2029 &lpar;Ali Azhar/HPCwire&rpar;](https://www.techmeme.com/261212/p9#a261212p9)
- - [Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock &lpar;Meir Orbach/CTech&rpar;](https://www.techmeme.com/261212/p8#a261212p8)<!-- TECH:END -->
+ - [Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access &lpar;Anthropic&rpar;](https://www.techmeme.com/261212/p21#a261212p21)
+ - [Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&#39;d spent a lot or all their free time differently &lpar;Derek Thompson&rpar;](https://www.techmeme.com/261212/p20#a261212p20)
+ - [Deep dive on the online gambling boom&#39;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&#39;s AG unveiled rules to flag at-risk bettors &lpar;NBC News&rpar;](https://www.techmeme.com/261212/p19#a261212p19)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
