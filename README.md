@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Dirty old trick](http://9gag.com/gag/aXLbwKD)
- - 🚯 [Customer states rattling noise in exhaust...](http://9gag.com/gag/avW0n3n)
- - 🚯 [Dirty old trick](http://9gag.com/gag/aXLbwKD)<!-- MEMES:END -->
+ - 🚖 [Honesty is the best policy](http://9gag.com/gag/axWNDXn)
+ - 🚯 [Gotye Sues Doechii For $10 Million Over &#39;Somebody I Used To Know&#39; Sample In Her Biggest Hit](http://9gag.com/gag/aAQYw5o)
+ - 🚯 [Can you see the spinning flying bird? Whenever you pause the video, it will disappear.](http://9gag.com/gag/awgr5A8)<!-- MEMES:END -->
 
 --- 
 
