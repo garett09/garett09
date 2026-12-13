@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access &lpar;Anthropic&rpar;](https://www.techmeme.com/261212/p21#a261212p21)
- - [Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&#39;d spent a lot or all their free time differently &lpar;Derek Thompson&rpar;](https://www.techmeme.com/261212/p20#a261212p20)
- - [Deep dive on the online gambling boom&#39;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&#39;s AG unveiled rules to flag at-risk bettors &lpar;NBC News&rpar;](https://www.techmeme.com/261212/p19#a261212p19)<!-- TECH:END -->
+ - [C4ADS, a DC nonprofit that aided NYT&#39;s Megaspeed reporting, calls the story &quot;the tip of the iceberg&quot; and flags Foxconn-linked chip transshipment intermediaries &lpar;Connie Loizos/TechCrunch&rpar;](https://www.techmeme.com/261213/p18#a261213p18)
+ - [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
+ - [Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China&#39;s exports to local government-backed data centers sitting idle &lpar;Bloomberg&rpar;](https://www.techmeme.com/261213/p17#a261213p17)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
