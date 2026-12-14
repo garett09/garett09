@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [C4ADS, a DC nonprofit that aided NYT&#39;s Megaspeed reporting, calls the story &quot;the tip of the iceberg&quot; and flags Foxconn-linked chip transshipment intermediaries &lpar;Connie Loizos/TechCrunch&rpar;](https://www.techmeme.com/261213/p18#a261213p18)
- - [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
- - [Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China&#39;s exports to local government-backed data centers sitting idle &lpar;Bloomberg&rpar;](https://www.techmeme.com/261213/p17#a261213p17)<!-- TECH:END -->
+ - [UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers &lpar;Lawrence White/Reuters&rpar;](https://www.techmeme.com/261214/p17#a261214p17)
+ - [A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations &lpar;Cecilia Kang/New York Times&rpar;](https://www.techmeme.com/261214/p16#a261214p16)
+ - [Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027](https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
