@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
- - 🚯 [Can you see the spinning flying bird? Whenever you pause the video, it will disappear.](http://9gag.com/gag/awgr5A8)
+ - 🚖 [Good movie](http://9gag.com/gag/az5bqBz)
+ - 🚯 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
  - 🚯 [Hawaiian man](http://9gag.com/gag/aEMwYOp)<!-- MEMES:END -->
 
 --- 
