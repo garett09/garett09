@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers &lpar;Lawrence White/Reuters&rpar;](https://www.techmeme.com/261214/p17#a261214p17)
- - [A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations &lpar;Cecilia Kang/New York Times&rpar;](https://www.techmeme.com/261214/p16#a261214p16)
- - [Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027](https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/)<!-- TECH:END -->
+ - [A comparison of Meta&#39;s Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost &lpar;Jessica Wachtel/The New Stack&rpar;](https://www.techmeme.com/261215/p9#a261215p9)
+ - [Motorola’s rumored earbuds with cameras could be called the ‘Vision Buds Pro’](https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/)
+ - [The Thread Group’s next mesh network standard goes sub-GHz for busy indoor environments](https://www.androidauthority.com/tweed-by-thread-group-3746380/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
