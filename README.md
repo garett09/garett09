@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Good movie](http://9gag.com/gag/az5bqBz)
- - 🚯 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
- - 🚯 [Hawaiian man](http://9gag.com/gag/aEMwYOp)<!-- MEMES:END -->
+ - 🚖 [Hawaiian man](http://9gag.com/gag/aEMwYOp)
+ - 🚯 [Good movie](http://9gag.com/gag/az5bqBz)
+ - 🚯 [Karma](http://9gag.com/gag/aRLQjNB)<!-- MEMES:END -->
 
 --- 
 
