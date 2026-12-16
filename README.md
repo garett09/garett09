@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [A comparison of Meta&#39;s Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost &lpar;Jessica Wachtel/The New Stack&rpar;](https://www.techmeme.com/261215/p9#a261215p9)
- - [Motorola’s rumored earbuds with cameras could be called the ‘Vision Buds Pro’](https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/)
- - [The Thread Group’s next mesh network standard goes sub-GHz for busy indoor environments](https://www.androidauthority.com/tweed-by-thread-group-3746380/)<!-- TECH:END -->
+ - [Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India &lpar;TechCrunch&rpar;](https://www.techmeme.com/261216/p2#a261216p2)
+ - [Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July &lpar;The Information&rpar;](https://www.techmeme.com/261216/p1#a261216p1)
+ - [Google Flow’s agent can now plan, shoot, score, and edit a video for you](https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
