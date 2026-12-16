@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India &lpar;TechCrunch&rpar;](https://www.techmeme.com/261216/p2#a261216p2)
- - [Sources: Fireworks AI, which helps developers run and train open-source models, has been in talks to raise funding at a ~$32B valuation, up from $17.5B in July &lpar;The Information&rpar;](https://www.techmeme.com/261216/p1#a261216p1)
- - [Google Flow’s agent can now plan, shoot, score, and edit a video for you](https://www.androidauthority.com/google-flow-agent-multi-shot-videos-3746988/)<!-- TECH:END -->
+ - [The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date &lpar;Jody Godoy/Reuters&rpar;](https://www.techmeme.com/261216/p51#a261216p51)
+ - [Apple extends long-running partnership with Micron to fabricate RAM in the US](https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us?utm_source=rss)
+ - [Save $400 on Apple&#39;s 1TB M5 MacBook Air](https://appleinsider.com/articles/26/12/16/save-400-on-apples-1tb-m5-macbook-air?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
