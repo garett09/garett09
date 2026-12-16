@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)
- - 🚯 [WWYD?](http://9gag.com/gag/aPxvjgP)
- - 🚯 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)<!-- MEMES:END -->
+ - 🚯 [If you can only watch one what would it be?](http://9gag.com/gag/a2MNox9)
+ - 🚯 [If money wasn&#39;t an issue, where would you rather spend the rest of your life?](http://9gag.com/gag/aLLKwnV)<!-- MEMES:END -->
 
 --- 
 
