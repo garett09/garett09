@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date &lpar;Jody Godoy/Reuters&rpar;](https://www.techmeme.com/261216/p51#a261216p51)
- - [Apple extends long-running partnership with Micron to fabricate RAM in the US](https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us?utm_source=rss)
- - [Save $400 on Apple&#39;s 1TB M5 MacBook Air](https://appleinsider.com/articles/26/12/16/save-400-on-apples-1tb-m5-macbook-air?utm_source=rss)<!-- TECH:END -->
+ - [Here’s your first look at Link to Windows turning Android phones into a PC display](https://www.androidauthority.com/link-to-windows-extend-display-interface-3747436/)
+ - [Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC](https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/)
+ - [Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs &lpar;Jyoti Mann/The Information&rpar;](https://www.techmeme.com/261216/p68#a261216p68)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
