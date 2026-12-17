@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership &lpar;Richard Nieva/Forbes&rpar;](https://www.techmeme.com/261216/p76#a261216p76)
- - [Can GPT-6.3 Astra really guess your phone PIN? We got some answers from the people who tested it](https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/)
- - [The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy &lpar;Gilad Edelman/The Atlantic&rpar;](https://www.techmeme.com/261216/p75#a261216p75)<!-- TECH:END -->
+ - [How Huawei, CXMT, SMIC, YMTC, and other Chinese companies are leaning on novel chip design techniques to mitigate US export curbs and a lack of ASML EUV tools &lpar;Bloomberg&rpar;](https://www.techmeme.com/261217/p23#a261217p23)
+ - [A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat](https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/)
+ - [Tesla spent 2026 quietly quitting the car business](https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
