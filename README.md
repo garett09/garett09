@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [How Huawei, CXMT, SMIC, YMTC, and other Chinese companies are leaning on novel chip design techniques to mitigate US export curbs and a lack of ASML EUV tools &lpar;Bloomberg&rpar;](https://www.techmeme.com/261217/p23#a261217p23)
- - [A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat](https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/)
- - [Tesla spent 2026 quietly quitting the car business](https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab)<!-- TECH:END -->
+ - [Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., net income up 801% YoY to $47.2B, and projects Q2 revenue above estimates &lpar;Katie Tarasov/CNBC&rpar;](https://www.techmeme.com/261217/p59#a261217p59)
+ - [Google releases Android 18 Beta 2 for Pixel phones](https://www.androidauthority.com/android-18-beta-2-3747909/)
+ - [Faster, more efficient local AI models for Mac built by Apple &amp; Google collaboration](https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
