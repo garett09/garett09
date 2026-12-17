@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Here’s your first look at Link to Windows turning Android phones into a PC display](https://www.androidauthority.com/link-to-windows-extend-display-interface-3747436/)
- - [Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC](https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/)
- - [Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs &lpar;Jyoti Mann/The Information&rpar;](https://www.techmeme.com/261216/p68#a261216p68)<!-- TECH:END -->
+ - [Sources: Anthropic suspended its work with Mercor after a late November cyberattack on the AI data company that also prompted Google to pause its partnership &lpar;Richard Nieva/Forbes&rpar;](https://www.techmeme.com/261216/p76#a261216p76)
+ - [Can GPT-6.3 Astra really guess your phone PIN? We got some answers from the people who tested it](https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/)
+ - [The literary industry may hurt its credibility and help cheaters by rejecting AI detectors like Pangram as unreliable or biased, despite evidence of accuracy &lpar;Gilad Edelman/The Atlantic&rpar;](https://www.techmeme.com/261216/p75#a261216p75)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
