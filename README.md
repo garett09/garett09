@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Samsung’s Android XR glasses with a display could launch in October 2027](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/)
- - [iPhone Air 2 will gain dual cameras at the cost of becoming thicker](https://appleinsider.com/articles/26/12/18/iphone-air-2-will-gain-dual-cameras-at-the-cost-of-becoming-thicker?utm_source=rss)
- - [The Best Internet and Cell Phone Bundles &lpar;2026&rpar;](https://www.wired.com/story/best-internet-and-cell-phone-bundles/)<!-- TECH:END -->
+ - [Android 18 could give gamers control over thumbstick sensitivity and deadzones](https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/)
+ - [OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots &lpar;Ivan Mehta/TechCrunch&rpar;](https://www.techmeme.com/261218/p22#a261218p22)
+ - [Bain&#39;s Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February &lpar;Bloomberg&rpar;](https://www.techmeme.com/261218/p21#a261218p21)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
