@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
- - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
- - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
+ - [Samsung’s Android XR glasses with a display could launch in October 2027](https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/)
+ - [iPhone Air 2 will gain dual cameras at the cost of becoming thicker](https://appleinsider.com/articles/26/12/18/iphone-air-2-will-gain-dual-cameras-at-the-cost-of-becoming-thicker?utm_source=rss)
+ - [The Best Internet and Cell Phone Bundles &lpar;2026&rpar;](https://www.wired.com/story/best-internet-and-cell-phone-bundles/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
