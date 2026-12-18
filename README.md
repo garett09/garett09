@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Android 18 could give gamers control over thumbstick sensitivity and deadzones](https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/)
- - [OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots &lpar;Ivan Mehta/TechCrunch&rpar;](https://www.techmeme.com/261218/p22#a261218p22)
- - [Bain&#39;s Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February &lpar;Bloomberg&rpar;](https://www.techmeme.com/261218/p21#a261218p21)<!-- TECH:END -->
+ - [Gemini is sometimes telling kids the truth about Santa](https://www.androidauthority.com/gemini-for-home-santa-3748456/)
+ - [Can a New Name Get TP-Link Past the FCC’s Router Ban?](https://www.cnet.com/home/internet/tp-link-arqorem-fcc-router-ban-new-name/)
+ - [A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 &quot;Flawed&quot;, and a new audit found issues in all five benchmarks it examined &lpar;Hamel&#39;s Blog&rpar;](https://www.techmeme.com/261218/p34#a261218p34)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
