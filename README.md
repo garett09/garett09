@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
+ - 🚖 [Ain&#39;t no way](http://9gag.com/gag/amWXgpj)
  - 🚯 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
- - 🚯 [The USA is a complete joke.](http://9gag.com/gag/a3GY1G8)<!-- MEMES:END -->
+ - 🚯 [Is it A or B?](http://9gag.com/gag/amWXg3V)<!-- MEMES:END -->
 
 --- 
 
