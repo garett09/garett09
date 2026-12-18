@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Ain&#39;t no way](http://9gag.com/gag/amWXgpj)
- - 🚯 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
+ - 🚖 [Is it A or B?](http://9gag.com/gag/amWXg3V)
+ - 🚯 [Is it A or B?](http://9gag.com/gag/amWXg3V)
  - 🚯 [Is it A or B?](http://9gag.com/gag/amWXg3V)<!-- MEMES:END -->
 
 --- 
