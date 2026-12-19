@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Your new phone might not be as new as you think. Here’s how to check](https://www.androidauthority.com/new-phone-hardware-checklist-3747401/)
- - [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)
- - [The Best Sonos Deals &lpar;2026&rpar;: 30% Off Soundbars and Speakers](https://www.wired.com/story/best-sonos-deals-december-2026/)<!-- TECH:END -->
+ - [Anthropic&#39;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &lpar;Nathan Lambert/Interconnects AI&rpar;](https://www.techmeme.com/261219/p12#a261219p12)
+ - [AirPods Max 2 return to record-low $399 during Amazon&#39;s last-minute sale](https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss)
+ - [Q&amp;A with Axa CEO Thomas Buberl on AI&#39;s impact on his insurance company and the insurance industry, why using Chinese models may become &quot;unavoidable&quot;, and more &lpar;Lee Harris/Financial Times&rpar;](https://www.techmeme.com/261219/p11#a261219p11)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
