@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Anthropic&#39;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &lpar;Nathan Lambert/Interconnects AI&rpar;](https://www.techmeme.com/261219/p12#a261219p12)
- - [AirPods Max 2 return to record-low $399 during Amazon&#39;s last-minute sale](https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss)
- - [Q&amp;A with Axa CEO Thomas Buberl on AI&#39;s impact on his insurance company and the insurance industry, why using Chinese models may become &quot;unavoidable&quot;, and more &lpar;Lee Harris/Financial Times&rpar;](https://www.techmeme.com/261219/p11#a261219p11)<!-- TECH:END -->
+ - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+ - [Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &lpar;Amanda Caswell/The New Stack&rpar;](https://www.techmeme.com/261219/p13#a261219p13)
+ - [Anthropic&#39;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &lpar;Nathan Lambert/Interconnects AI&rpar;](https://www.techmeme.com/261219/p12#a261219p12)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
