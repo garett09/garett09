@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p47#a261218p47)
- - [Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; &lpar;Sam McCandlish/Anthropic&rpar;](https://www.techmeme.com/261218/p46#a261218p46)
- - [A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&#39;s ouster, but clears him of commodities fraud &lpar;Kate Knibbs/Wired&rpar;](https://www.techmeme.com/261218/p45#a261218p45)<!-- TECH:END -->
+ - [Your new phone might not be as new as you think. Here’s how to check](https://www.androidauthority.com/new-phone-hardware-checklist-3747401/)
+ - [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)
+ - [The Best Sonos Deals &lpar;2026&rpar;: 30% Off Soundbars and Speakers](https://www.wired.com/story/best-sonos-deals-december-2026/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
