@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Americans please explain](http://9gag.com/gag/az5b2Yb)
- - 🚯 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
- - 🚯 [Americans please explain](http://9gag.com/gag/az5b2Yb)<!-- MEMES:END -->
+ - 🚖 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
+ - 🚯 [Yes, please](http://9gag.com/gag/ae4NQEb)
+ - 🚯 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)<!-- MEMES:END -->
 
 --- 
 
