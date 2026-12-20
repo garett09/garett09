@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Muse will harvest your interests to fuel Meta&#39;s ad machine](https://appleinsider.com/articles/26/12/20/muse-will-harvest-your-interests-to-fuel-metas-ad-machine?utm_source=rss)
- - [Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated &lpar;Financial Times&rpar;](https://www.techmeme.com/261220/p11#a261220p11)
- - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)<!-- TECH:END -->
+ - [Save up to $1,000 during B&amp;H&#39;s last-call Apple holiday sale](https://appleinsider.com/articles/26/12/20/save-up-to-1000-during-bhs-last-call-apple-holiday-sale?utm_source=rss)
+ - [Analysis: China&#39;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts &lpar;SemiAnalysis&rpar;](https://www.techmeme.com/261220/p17#a261220p17)
+ - [Apple TV&#39;s &#39;Silo&#39; spinoff could be called &#39;Evergreen&#39;](https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
