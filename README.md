@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Crimea tonight\u2026.](http://9gag.com/gag/aQgqgV8)
- - 🚯 [Dew it](http://9gag.com/gag/aEMw0Ax)
- - 🚯 [Draft time](http://9gag.com/gag/a6Dwq4q)<!-- MEMES:END -->
+ - 🚖 [Dew it](http://9gag.com/gag/aEMw0Ax)
+ - 🚯 [Before and after opening](http://9gag.com/gag/a8AW6m3)
+ - 🚯 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
 
 --- 
 
