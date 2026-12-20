@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
- - [Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &lpar;Amanda Caswell/The New Stack&rpar;](https://www.techmeme.com/261219/p13#a261219p13)
- - [Anthropic&#39;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &lpar;Nathan Lambert/Interconnects AI&rpar;](https://www.techmeme.com/261219/p12#a261219p12)<!-- TECH:END -->
+ - [A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe &lpar;Ionut Arghire/SecurityWeek&rpar;](https://www.techmeme.com/261219/p16#a261219p16)
+ - [A look at Shenzhen&#39;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &lpar;Gill Plimmer/Financial Times&rpar;](https://www.techmeme.com/261219/p15#a261219p15)
+ - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
