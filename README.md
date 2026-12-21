@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures &lpar;Alice Tecotzky/Business Insider&rpar;](https://www.techmeme.com/261220/p26#a261220p26)
- - [Sunday Reboot: Lessons learned and Santa vs Privacy](https://appleinsider.com/articles/26/12/21/sunday-reboot-lessons-learned-and-santa-vs-privacy?utm_source=rss)
- - [OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; &lpar;Richard Lawler/The Verge&rpar;](https://www.techmeme.com/261220/p25#a261220p25)<!-- TECH:END -->
+ - [Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures &lpar;Madison Mills/Axios&rpar;](https://www.techmeme.com/261221/p21#a261221p21)
+ - [Google Messages could soon combine its two location sharing options into one](https://www.androidauthority.com/google-messages-simplified-location-sharing-options-apk-teardown-3748715/)
+ - [Samsung reportedly wants MicroLED on the Galaxy Watch, but it could come with a long wait](https://www.androidauthority.com/samsung-galaxy-watch-micro-led-3748649/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
