@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - 🚯 [We are Fxxx](http://9gag.com/gag/avW0eW5)
- - 🚯 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
+ - 🚯 [Know your place you trash! It&#39;s Devon you disrespect](http://9gag.com/gag/aRLQZyj)
+ - 🚯 [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)<!-- MEMES:END -->
 
 --- 
 
