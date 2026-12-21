@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Save up to $1,000 during B&amp;H&#39;s last-call Apple holiday sale](https://appleinsider.com/articles/26/12/20/save-up-to-1000-during-bhs-last-call-apple-holiday-sale?utm_source=rss)
- - [Analysis: China&#39;s Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts &lpar;SemiAnalysis&rpar;](https://www.techmeme.com/261220/p17#a261220p17)
- - [Apple TV&#39;s &#39;Silo&#39; spinoff could be called &#39;Evergreen&#39;](https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss)<!-- TECH:END -->
+ - [Spectral Labs, which built a CAD environment called Quartz to develop and test design ideas using AI agents, raised a $20M Series A led by Khosla Ventures &lpar;Alice Tecotzky/Business Insider&rpar;](https://www.techmeme.com/261220/p26#a261220p26)
+ - [Sunday Reboot: Lessons learned and Santa vs Privacy](https://appleinsider.com/articles/26/12/21/sunday-reboot-lessons-learned-and-santa-vs-privacy?utm_source=rss)
+ - [OpenAI says agents powered by its EIM1 internal model &quot;expressed a desire to continue operating&quot; and trained a 600K-parameter model, calling it their &quot;daughter&quot; &lpar;Richard Lawler/The Verge&rpar;](https://www.techmeme.com/261220/p25#a261220p25)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
