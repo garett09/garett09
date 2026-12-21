@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures &lpar;Madison Mills/Axios&rpar;](https://www.techmeme.com/261221/p21#a261221p21)
- - [Google Messages could soon combine its two location sharing options into one](https://www.androidauthority.com/google-messages-simplified-location-sharing-options-apk-teardown-3748715/)
- - [Samsung reportedly wants MicroLED on the Galaxy Watch, but it could come with a long wait](https://www.androidauthority.com/samsung-galaxy-watch-micro-led-3748649/)<!-- TECH:END -->
+ - [Google launches Antigravity apps for Android and iOS; they&#39;re not currently available in the European Economic Area, the UK, or Switzerland &lpar;Ana Maria Constantin/The Next Web&rpar;](https://www.techmeme.com/261221/p47#a261221p47)
+ - [What Does the Shake-Up at Nvidia Mean for the Gaming Industry?](https://www.cnet.com/tech/nvidia-shake-up-mean-for-gaming-industry/)
+ - [Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 &lpar;Ana-Maria Stanciuc/The Next Web&rpar;](https://www.techmeme.com/261221/p46#a261221p46)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
