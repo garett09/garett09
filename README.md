@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike &lpar;David Pierce/The Verge&rpar;](https://www.techmeme.com/261222/p26#a261222p26)
- - [Jay-Z&#39;s &#39;The Distance&#39; is Apple&#39;s best Super Bowl Halftime Show teaser yet](https://appleinsider.com/articles/26/12/22/jay-zs-the-distance-is-apples-best-super-bowl-halftime-show-teaser-yet?utm_source=rss)
- - [Xbox is down, stopping users from signing in and playing games](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)<!-- TECH:END -->
+ - [Sources: Trump has given little indication of whether he will sign the chip export control bills; chip companies are broadly resigned to the bills becoming law &lpar;Politico&rpar;](https://www.techmeme.com/261222/p45#a261222p45)
+ - [Brian Armstrong sparks backlash by calling most crypto tokens &quot;noise&quot;; critics note Coinbase still lists hundreds of tokens and say his realization came late &lpar;Muyao Shen/Bloomberg&rpar;](https://www.techmeme.com/261222/p44#a261222p44)
+ - [After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261222/p43#a261222p43)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
