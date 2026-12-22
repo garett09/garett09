@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - 🚯 [Know your place you trash! It&#39;s Devon you disrespect](http://9gag.com/gag/aRLQZyj)
+ - 🚖 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 🚯 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
  - 🚯 [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)<!-- MEMES:END -->
 
 --- 
