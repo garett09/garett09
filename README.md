@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google launches Antigravity apps for Android and iOS; they&#39;re not currently available in the European Economic Area, the UK, or Switzerland &lpar;Ana Maria Constantin/The Next Web&rpar;](https://www.techmeme.com/261221/p47#a261221p47)
- - [What Does the Shake-Up at Nvidia Mean for the Gaming Industry?](https://www.cnet.com/tech/nvidia-shake-up-mean-for-gaming-industry/)
- - [Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 &lpar;Ana-Maria Stanciuc/The Next Web&rpar;](https://www.techmeme.com/261221/p46#a261221p46)<!-- TECH:END -->
+ - [Google is rolling out ‘Transitive Pairing’ to Android to make airplane entertainment less annoying](https://www.androidauthority.com/google-transitive-pairing-android-3748957/)
+ - [AT&amp;T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones](https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/)
+ - [Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings](https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
