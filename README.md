@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
- - 🚯 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - 🚯 [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)<!-- MEMES:END -->
+ - 🚖 [GAMERS FOUND A WAY around protester immunity!](http://9gag.com/gag/aD7082O)
+ - 🚯 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 🚯 [GAMERS FOUND A WAY around protester immunity!](http://9gag.com/gag/aD7082O)<!-- MEMES:END -->
 
 --- 
 
