@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [GAMERS FOUND A WAY around protester immunity!](http://9gag.com/gag/aD7082O)
+ - 🚖 [Yes indeed](http://9gag.com/gag/aK1zvKO)
  - 🚯 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
- - 🚯 [GAMERS FOUND A WAY around protester immunity!](http://9gag.com/gag/aD7082O)<!-- MEMES:END -->
+ - 🚯 [Yes indeed](http://9gag.com/gag/aK1zvKO)<!-- MEMES:END -->
 
 --- 
 
