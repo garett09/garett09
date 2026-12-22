@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google is rolling out ‘Transitive Pairing’ to Android to make airplane entertainment less annoying](https://www.androidauthority.com/google-transitive-pairing-android-3748957/)
- - [AT&amp;T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones](https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/)
- - [Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings](https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/)<!-- TECH:END -->
+ - [The Browser Company shuts down its Arc browser after over five years of development, citing an AI-driven cybersecurity arms race that caused bug fixes to spike &lpar;David Pierce/The Verge&rpar;](https://www.techmeme.com/261222/p26#a261222p26)
+ - [Jay-Z&#39;s &#39;The Distance&#39; is Apple&#39;s best Super Bowl Halftime Show teaser yet](https://appleinsider.com/articles/26/12/22/jay-zs-the-distance-is-apples-best-super-bowl-halftime-show-teaser-yet?utm_source=rss)
+ - [Xbox is down, stopping users from signing in and playing games](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
