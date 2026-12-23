@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China &lpar;Stu Woo/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p53#a261222p53)
- - [Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana&#39;s AG over its alleged role in creating a platform that harmed minors &lpar;Victoria Eavis/Montana Free Press&rpar;](https://www.techmeme.com/261222/p52#a261222p52)
- - [Sources: an interagency panel suggested 20-30 names for Commerce&#39;s Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &lpar;Robbie Whelan/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p51#a261222p51)<!-- TECH:END -->
+ - [Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia&#39;s disclosure delays; PwC audits Nvidia &lpar;Financial Times&rpar;](https://www.techmeme.com/261223/p19#a261223p19)
+ - [Motorola phones with GrapheneOS can still use Motorola camera app, no alternatives needed](https://www.androidauthority.com/motorola-signature-27-grapheneos-camera-3749652/)
+ - [An Emirati royal gives a 49% stake in Trump&#39;s World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it &quot;encouraged&quot; the move &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261223/p18#a261223p18)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
