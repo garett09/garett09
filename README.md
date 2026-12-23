@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia&#39;s disclosure delays; PwC audits Nvidia &lpar;Financial Times&rpar;](https://www.techmeme.com/261223/p19#a261223p19)
- - [Motorola phones with GrapheneOS can still use Motorola camera app, no alternatives needed](https://www.androidauthority.com/motorola-signature-27-grapheneos-camera-3749652/)
- - [An Emirati royal gives a 49% stake in Trump&#39;s World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it &quot;encouraged&quot; the move &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261223/p18#a261223p18)<!-- TECH:END -->
+ - [Apple insists Epic is demanding files irrelevant to the legal battle](https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss)
+ - [Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash &lpar;The Information&rpar;](https://www.techmeme.com/261223/p32#a261223p32)
+ - [California Weighs $2.5M Waymo Fine Over Transporting Minors](https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
