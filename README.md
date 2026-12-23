@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Trump has given little indication of whether he will sign the chip export control bills; chip companies are broadly resigned to the bills becoming law &lpar;Politico&rpar;](https://www.techmeme.com/261222/p45#a261222p45)
- - [Brian Armstrong sparks backlash by calling most crypto tokens &quot;noise&quot;; critics note Coinbase still lists hundreds of tokens and say his realization came late &lpar;Muyao Shen/Bloomberg&rpar;](https://www.techmeme.com/261222/p44#a261222p44)
- - [After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261222/p43#a261222p43)<!-- TECH:END -->
+ - [How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China &lpar;Stu Woo/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p53#a261222p53)
+ - [Roblox agrees to pay $11.1M and change business practices to settle a lawsuit by Montana&#39;s AG over its alleged role in creating a platform that harmed minors &lpar;Victoria Eavis/Montana Free Press&rpar;](https://www.techmeme.com/261222/p52#a261222p52)
+ - [Sources: an interagency panel suggested 20-30 names for Commerce&#39;s Entity List in summer 2025, including Megaspeed; Commerce took no action until November 2026 &lpar;Robbie Whelan/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p51#a261222p51)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
