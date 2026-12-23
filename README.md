@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 🚖 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)
  - 🚯 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 🚯 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)<!-- MEMES:END -->
+ - 🚯 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)<!-- MEMES:END -->
 
 --- 
 
