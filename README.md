@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [Social battery: 0%. Gaming battery: 100%. \ud83c\udfae Your Christmas survival starts with the Predator Atlas 8](http://9gag.com/gag/amWXx4V)
- - 🚯 [She won by split decision](http://9gag.com/gag/aQgq7Gd)
- - 🚯 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)<!-- MEMES:END -->
+ - 🚯 [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)
+ - 🚯 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)<!-- MEMES:END -->
 
 --- 
 
