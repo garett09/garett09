@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple insists Epic is demanding files irrelevant to the legal battle](https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss)
- - [Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash &lpar;The Information&rpar;](https://www.techmeme.com/261223/p32#a261223p32)
- - [California Weighs $2.5M Waymo Fine Over Transporting Minors](https://www.cnet.com/roadshow/automobiles/california-proposed-waymo-fine-transporting-minors-in-robotaxi/)<!-- TECH:END -->
+ - [How to get your 2026 Apple Music Replay playlist](https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist?utm_source=rss)
+ - [METR: agents powered by Anthropic&#39;s Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success &lpar;Kalyeena Makortoff/The Guardian&rpar;](https://www.techmeme.com/261223/p40#a261223p40)
+ - [Larry Ellison&#39;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 &lpar;Alicia Park/Forbes&rpar;](https://www.techmeme.com/261223/p39#a261223p39)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
