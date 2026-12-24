@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to get your 2026 Apple Music Replay playlist](https://appleinsider.com/inside/apple-music/tips/how-to-get-your-2023-apple-music-replay-playlist?utm_source=rss)
- - [METR: agents powered by Anthropic&#39;s Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success &lpar;Kalyeena Makortoff/The Guardian&rpar;](https://www.techmeme.com/261223/p40#a261223p40)
- - [Larry Ellison&#39;s net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 &lpar;Alicia Park/Forbes&rpar;](https://www.techmeme.com/261223/p39#a261223p39)<!-- TECH:END -->
+ - [Best dummy units yet show off iPhone 18 &amp; iPhone Air 2 better](https://appleinsider.com/articles/26/12/24/new-dummy-unit-leak-shows-apples-spring-2027-iphones?utm_source=rss)
+ - [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
+ - [OpenAI cutting off support for new ChatGPT &amp; Codex installs](https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
