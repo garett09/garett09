@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 🚯 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)
- - 🚯 [Yes indeed](http://9gag.com/gag/aK1zvKO)<!-- MEMES:END -->
+ - 🚖 [Social battery: 0%. Gaming battery: 100%. \ud83c\udfae Your Christmas survival starts with the Predator Atlas 8](http://9gag.com/gag/amWXx4V)
+ - 🚯 [She won by split decision](http://9gag.com/gag/aQgq7Gd)
+ - 🚯 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)<!-- MEMES:END -->
 
 --- 
 
