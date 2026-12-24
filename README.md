@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Best dummy units yet show off iPhone 18 &amp; iPhone Air 2 better](https://appleinsider.com/articles/26/12/24/new-dummy-unit-leak-shows-apples-spring-2027-iphones?utm_source=rss)
- - [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
- - [OpenAI cutting off support for new ChatGPT &amp; Codex installs](https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported?utm_source=rss)<!-- TECH:END -->
+ - [Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/)
+ - [Today’s NYT Connections Hints and Answers for Friday, Dec. 25, #1293](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-25-puzzle-1293/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
