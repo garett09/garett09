@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/)
- - [Today’s NYT Connections Hints and Answers for Friday, Dec. 25, #1293](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-25-puzzle-1293/)<!-- TECH:END -->
+ - [Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&#39;s $500B Ohio data center falls behind schedule &lpar;Bloomberg&rpar;](https://www.techmeme.com/261224/p27#a261224p27)
+ - [Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#39;re benefitting from their content without sharing the benefits&lpar;$&rpar;&quot; &lpar;Dominic Preston/The Verge&rpar;](https://www.techmeme.com/261224/p26#a261224p26)
+ - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
