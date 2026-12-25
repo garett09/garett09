@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy&#39;s $500B Ohio data center falls behind schedule &lpar;Bloomberg&rpar;](https://www.techmeme.com/261224/p27#a261224p27)
- - [Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#39;re benefitting from their content without sharing the benefits&lpar;$&rpar;&quot; &lpar;Dominic Preston/The Verge&rpar;](https://www.techmeme.com/261224/p26#a261224p26)
- - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)<!-- TECH:END -->
+ - [What to do first with the Mac you got for Christmas](https://appleinsider.com/inside/mac/tips/what-to-do-first-with-the-mac-you-got-for-christmas?utm_source=rss)
+ - [Anniversary iPhone 20 Pro&#39;s bezel-free design shown in first component leak](https://appleinsider.com/articles/26/12/25/anniversary-iphone-20-pros-bezel-free-design-shown-in-first-component-leak?utm_source=rss)
+ - [4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro](https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
