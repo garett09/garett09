@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [What to do first with the Mac you got for Christmas](https://appleinsider.com/inside/mac/tips/what-to-do-first-with-the-mac-you-got-for-christmas?utm_source=rss)
- - [Anniversary iPhone 20 Pro&#39;s bezel-free design shown in first component leak](https://appleinsider.com/articles/26/12/25/anniversary-iphone-20-pros-bezel-free-design-shown-in-first-component-leak?utm_source=rss)
- - [4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro](https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/)<!-- TECH:END -->
+ - [Is Apple One still worth it in 2027? We did the math.](https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss)
+ - [New US chip export controls could delay Xi Jinping&#39;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &lpar;Noah Smith/Noahpinion&rpar;](https://www.techmeme.com/261225/p13#a261225p13)
+ - [Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261225/p12#a261225p12)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
