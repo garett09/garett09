@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Do You Need the Apple Pencil for Your iPhone Duo?](https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/)
- - [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
- - [Best Puffer Jacket &lpar;2026&rpar;: Patagonia, Arc’teryx, REI](https://www.wired.com/gallery/the-best-puffer-jacket/)<!-- TECH:END -->
+ - [One song can ruin your entire Apple Music algorithm &amp; there needs to be a fix](https://appleinsider.com/articles/26/02/06/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss)
+ - [AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&#39;s dying; the bottom will fall out of the software industry &lpar;Steven Troughton-Smith/High Caffeine ...&rpar;](https://www.techmeme.com/261226/p9#a261226p9)
+ - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
