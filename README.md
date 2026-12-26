@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Is Apple One still worth it in 2027? We did the math.](https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss)
- - [New US chip export controls could delay Xi Jinping&#39;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &lpar;Noah Smith/Noahpinion&rpar;](https://www.techmeme.com/261225/p13#a261225p13)
- - [Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261225/p12#a261225p12)<!-- TECH:END -->
+ - [Today’s NYT Mini Crossword Answers for Saturday, Dec. 26](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-26-puzzle-824/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 26, #1028](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-26-puzzle-1028/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
