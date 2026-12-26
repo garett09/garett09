@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Mini Crossword Answers for Saturday, Dec. 26](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-26-puzzle-824/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 26, #1028](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-26-puzzle-1028/)<!-- TECH:END -->
+ - [Do You Need the Apple Pencil for Your iPhone Duo?](https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/)
+ - [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
+ - [Best Puffer Jacket &lpar;2026&rpar;: Patagonia, Arc’teryx, REI](https://www.wired.com/gallery/the-best-puffer-jacket/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
