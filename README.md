@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 🚯 [Who wins the catfight](http://9gag.com/gag/ae4NmXm)
- - 🚯 [Meet Miss Bumbum Brazil 2026&#39;s Winner After 27 Contestants Compete For Title Of Brazil&#39;s Best Booty](http://9gag.com/gag/a9zd29K)<!-- MEMES:END -->
+ - 🚯 [What is the FIRST thing you would look for?](http://9gag.com/gag/aBZKXoQ)
+ - 🚯 [Must resist temptation](http://9gag.com/gag/ayq5YQq)<!-- MEMES:END -->
 
 --- 
 
