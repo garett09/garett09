@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 🚯 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)
- - 🚯 [Must resist temptation](http://9gag.com/gag/ayq5YQq)<!-- MEMES:END -->
+ - 🚖 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)
+ - 🚯 [Art!?](http://9gag.com/gag/aD70OXK)
+ - 🚯 [Found this. I&#39;m pretty sure that won&#39;t work. Has anyone tried it?](http://9gag.com/gag/aVgOVEw)<!-- MEMES:END -->
 
 --- 
 
