@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)
- - 🚯 [Art!?](http://9gag.com/gag/aD70OXK)
- - 🚯 [Found this. I&#39;m pretty sure that won&#39;t work. Has anyone tried it?](http://9gag.com/gag/aVgOVEw)<!-- MEMES:END -->
+ - 🚖 [My favorite is Tirpitz](http://9gag.com/gag/a6DwjGe)
+ - 🚯 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
+ - 🚯 [X-mas](http://9gag.com/gag/ayq5YYq)<!-- MEMES:END -->
 
 --- 
 
