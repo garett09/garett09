@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [One song can ruin your entire Apple Music algorithm &amp; there needs to be a fix](https://appleinsider.com/articles/26/02/06/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss)
- - [AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&#39;s dying; the bottom will fall out of the software industry &lpar;Steven Troughton-Smith/High Caffeine ...&rpar;](https://www.techmeme.com/261226/p9#a261226p9)
- - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)<!-- TECH:END -->
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/)
+ - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
