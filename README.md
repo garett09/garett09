@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/)
- - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/)<!-- TECH:END -->
+ - [Here&#39;s what you should do first with that new iPad you got for Christmas](https://appleinsider.com/inside/ipad/tips/heres-what-you-should-do-first-with-that-new-ipad-you-got-for-christmas?utm_source=rss)
+ - [XGody Gimbal N8 Projector Review: Outclassed by the Competition](https://www.wired.com/review/xgody-gimbal-n8-projector/)
+ - [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
