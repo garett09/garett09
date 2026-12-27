@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Here&#39;s what you should do first with that new iPad you got for Christmas](https://appleinsider.com/inside/ipad/tips/heres-what-you-should-do-first-with-that-new-ipad-you-got-for-christmas?utm_source=rss)
- - [XGody Gimbal N8 Projector Review: Outclassed by the Competition](https://www.wired.com/review/xgody-gimbal-n8-projector/)
- - [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)<!-- TECH:END -->
+ - [Sources: a text sent on Trump&#39;s behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan &quot;inevitable&quot;, days after he said he&#39;d sign it &lpar;Alex Isenstadt/Axios&rpar;](https://www.techmeme.com/261227/p12#a261227p12)
+ - [Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 &lpar;Financial Times&rpar;](https://www.techmeme.com/261227/p11#a261227p11)
+ - [Florida&#39;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261227/p10#a261227p10)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
