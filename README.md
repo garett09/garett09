@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: a text sent on Trump&#39;s behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan &quot;inevitable&quot;, days after he said he&#39;d sign it &lpar;Alex Isenstadt/Axios&rpar;](https://www.techmeme.com/261227/p12#a261227p12)
- - [Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 &lpar;Financial Times&rpar;](https://www.techmeme.com/261227/p11#a261227p11)
- - [Florida&#39;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261227/p10#a261227p10)<!-- TECH:END -->
+ - [ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261227/p19#a261227p19)
+ - [Your Gmail inbox will soon stop pulling in mail from other accounts](https://www.androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007/)
+ - [Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
