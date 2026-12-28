@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261227/p19#a261227p19)
- - [Your Gmail inbox will soon stop pulling in mail from other accounts](https://www.androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007/)
- - [Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/)<!-- TECH:END -->
+ - [Amber&#39;s ever-unchanging desk setup: even lower tech for 2026](https://appleinsider.com/articles/26/12/28/ambers-ever-unchanging-desk-setup-even-lower-tech-for-2026?utm_source=rss)
+ - [China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics &lpar;Brian Spegele/Wall Street Journal&rpar;](https://www.techmeme.com/261228/p16#a261228p16)
+ - [Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos](https://www.androidauthority.com/android-file-picker-preview-files-apk-teardown-3750264/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
