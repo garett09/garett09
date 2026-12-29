@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Amber&#39;s ever-unchanging desk setup: even lower tech for 2026](https://appleinsider.com/articles/26/12/28/ambers-ever-unchanging-desk-setup-even-lower-tech-for-2026?utm_source=rss)
- - [China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics &lpar;Brian Spegele/Wall Street Journal&rpar;](https://www.techmeme.com/261228/p16#a261228p16)
- - [Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos](https://www.androidauthority.com/android-file-picker-preview-files-apk-teardown-3750264/)<!-- TECH:END -->
+ - [Rein Security says it was able to manipulate Amazon&#39;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &lpar;Financial Times&rpar;](https://www.techmeme.com/261228/p22#a261228p22)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/)
+ - [Today’s NYT Mini Crossword Answers for Monday, Dec. 28](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
