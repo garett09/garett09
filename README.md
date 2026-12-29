@@ -149,7 +149,7 @@ while(dev.isCoding() && dev.isStuck())
 <!-- MEMES:START -->
  - 🚖 [Gamers always see bonus playtime. Turn every spare moment into game time with the Predator Atlas 8.](http://9gag.com/gag/aBZKoqx)
  - 🚯 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - 🚯 [The future is now, old man](http://9gag.com/gag/ae4NdGQ)<!-- MEMES:END -->
+ - 🚯 [Good news](http://9gag.com/gag/aBZKjKZ)<!-- MEMES:END -->
 
 --- 
 
