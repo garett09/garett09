@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [HomeView owners are getting a third wall-mount option in January](https://appleinsider.com/articles/26/12/29/homeview-owners-are-getting-a-third-wall-mount-option-in-january?utm_source=rss)
- - [AirPods Pro 3 firmware issue could be filling up your iPhone&#39;s storage](https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage?utm_source=rss)
- - [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review)<!-- TECH:END -->
+ - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
+ - [Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be &quot;hard&quot; to recreate from the stolen copies &lpar;Financial Times&rpar;](https://www.techmeme.com/261229/p22#a261229p22)
+ - [Anthropic Disables System-Scanning Software on Claude Apps](https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
