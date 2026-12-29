@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - 🚯 [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)
- - 🚯 [Go sports](http://9gag.com/gag/ayq5VDW)<!-- MEMES:END -->
+ - 🚖 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)
+ - 🚯 [Go sports](http://9gag.com/gag/ayq5VDW)
+ - 🚯 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)<!-- MEMES:END -->
 
 --- 
 
