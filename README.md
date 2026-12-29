@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Rein Security says it was able to manipulate Amazon&#39;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &lpar;Financial Times&rpar;](https://www.techmeme.com/261228/p22#a261228p22)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/)
- - [Today’s NYT Mini Crossword Answers for Monday, Dec. 28](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/)<!-- TECH:END -->
+ - [HomeView owners are getting a third wall-mount option in January](https://appleinsider.com/articles/26/12/29/homeview-owners-are-getting-a-third-wall-mount-option-in-january?utm_source=rss)
+ - [AirPods Pro 3 firmware issue could be filling up your iPhone&#39;s storage](https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage?utm_source=rss)
+ - [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
