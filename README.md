@@ -147,7 +147,7 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 🚖 [Meet The Japanese Politician Going Viral For Her Revealing Photoshoot To Attract Young Voters](http://9gag.com/gag/aj7rvYR)
  - 🚯 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
  - 🚯 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
 
