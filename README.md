@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/)
- - [A federal judge rules Trump Media&#39;s Truth API, which sells &quot;real-time&quot; access to Trump&#39;s Truth Social posts, likely violates the First and Fifth amendments &lpar;Todd Spangler/Variety&rpar;](https://www.techmeme.com/261229/p27#a261229p27)
- - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)<!-- TECH:END -->
+ - [Update your Claude install to kill Anthropic&#39;s data theft](https://appleinsider.com/articles/26/12/30/update-your-claude-install-to-kill-anthropics-data-theft?utm_source=rss)
+ - [New leak shows Galaxy S27 could tap into your email to show bookings and events](https://www.androidauthority.com/samsung-email-galaxy-s27-now-brief-nudge-leak-3750954/)
+ - [Christopher Curry, co-founder of Acorn Computers, which built the first ARM processor and helped establish Arm Holdings as a spinoff, died on December 5 at 80 &lpar;Mick O&#39;Hare/The Guardian&rpar;](https://www.techmeme.com/261230/p20#a261230p20)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
