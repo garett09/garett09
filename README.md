@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
- - [Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be &quot;hard&quot; to recreate from the stolen copies &lpar;Financial Times&rpar;](https://www.techmeme.com/261229/p22#a261229p22)
- - [Anthropic Disables System-Scanning Software on Claude Apps](https://www.cnet.com/tech/services-and-software/anthropic-disables-system-scanning-software-on-claude-apps/)<!-- TECH:END -->
+ - [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 30](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-30-2026/)
+ - [A federal judge rules Trump Media&#39;s Truth API, which sells &quot;real-time&quot; access to Trump&#39;s Truth Social posts, likely violates the First and Fifth amendments &lpar;Todd Spangler/Variety&rpar;](https://www.techmeme.com/261229/p27#a261229p27)
+ - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
