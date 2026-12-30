@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)
- - 🚯 [Go sports](http://9gag.com/gag/ayq5VDW)
- - 🚯 [Rust is a misnomer](http://9gag.com/gag/aWpZeeA)<!-- MEMES:END -->
+ - 🚖 [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 🚯 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
+ - 🚯 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
 
 --- 
 
