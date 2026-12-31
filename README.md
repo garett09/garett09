@@ -147,8 +147,8 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
- - 🚯 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
+ - 🚖 [Educational](http://9gag.com/gag/aRLQd8q)
+ - 🚯 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
  - 🚯 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
 
 --- 
