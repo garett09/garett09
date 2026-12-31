@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [What Will AI Break in 2027?](https://www.cnet.com/tech/services-and-software/what-will-ai-break-in-2027/)
- - [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best)
- - [Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&#39;t work on the bots &lpar;Christopher Otts/Wall Street Journal&rpar;](https://www.techmeme.com/261231/p9#a261231p9)<!-- TECH:END -->
+ - [Happy New Year from all of us here at AppleInsider](https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss)
+ - [Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
