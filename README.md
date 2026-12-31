@@ -148,8 +148,8 @@ while(dev.isCoding() && dev.isStuck())
 
 <!-- MEMES:START -->
  - 🚖 [Power wash](http://9gag.com/gag/aO2qE8N)
- - 🚯 [Meet The Japanese Politician Going Viral For Her Revealing Photoshoot To Attract Young Voters](http://9gag.com/gag/aj7rvYR)
- - 🚯 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)<!-- MEMES:END -->
+ - 🚯 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)
+ - 🚯 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
 
 --- 
 
