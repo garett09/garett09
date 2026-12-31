@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
- - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)
- - [The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards &lpar;Raphael Satter/Reuters&rpar;](https://www.techmeme.com/261230/p32#a261230p32)<!-- TECH:END -->
+ - [Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food &lpar;Achol Arok/The Guardian&rpar;](https://www.techmeme.com/261230/p38#a261230p38)
+ - [A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency&#39;s authority over prediction markets and on challenging US state regulations &lpar;Bloomberg&rpar;](https://www.techmeme.com/261230/p37#a261230p37)
+ - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
