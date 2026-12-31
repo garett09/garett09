@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food &lpar;Achol Arok/The Guardian&rpar;](https://www.techmeme.com/261230/p38#a261230p38)
- - [A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency&#39;s authority over prediction markets and on challenging US state regulations &lpar;Bloomberg&rpar;](https://www.techmeme.com/261230/p37#a261230p37)
- - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)<!-- TECH:END -->
+ - [What Will AI Break in 2027?](https://www.cnet.com/tech/services-and-software/what-will-ai-break-in-2027/)
+ - [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best)
+ - [Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don&#39;t work on the bots &lpar;Christopher Otts/Wall Street Journal&rpar;](https://www.techmeme.com/261231/p9#a261231p9)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
