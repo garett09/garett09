@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Happy New Year from all of us here at AppleInsider](https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss)
- - [Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/)<!-- TECH:END -->
+ - [Anthropic&#39;s Rahul Patil apologizes for &quot;two privacy incidents&quot; and lists privacy measures, including audits of vendors and Anthropic&#39;s data collection practices &lpar;@anthropicai&rpar;](https://www.techmeme.com/261231/p27#a261231p27)
+ - [Analysis: WhatsApp for Mac can compile a history of a user&#39;s relationships with others without reading messages; one analytics record has 198 fields per chat &lpar;Symbolic Software&rpar;](https://www.techmeme.com/261231/p26#a261231p26)
+ - [DNI Jay Clayton says the signatories of the White House&#39;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety &lpar;Ashley Gold/Semafor&rpar;](https://www.techmeme.com/261231/p25#a261231p25)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
