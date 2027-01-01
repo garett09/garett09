@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [What would it be?](http://9gag.com/gag/aoWz7MA)
- - 🚯 [Educational](http://9gag.com/gag/aRLQd8q)
- - 🚯 [It&#39;s almost midnight.](http://9gag.com/gag/avW0jgO)<!-- MEMES:END -->
+ - 🚖 [Interesting dilemma, i wonder whose side will 9gag take](http://9gag.com/gag/aK1zMAQ)
+ - 🚯 [What would it be?](http://9gag.com/gag/aoWz7MA)
+ - 🚯 [Cat&#39;s in the cradle &amp; the silver spoon...](http://9gag.com/gag/aqRmEvL)<!-- MEMES:END -->
 
 --- 
 
