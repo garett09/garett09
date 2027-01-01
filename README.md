@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Anthropic&#39;s Rahul Patil apologizes for &quot;two privacy incidents&quot; and lists privacy measures, including audits of vendors and Anthropic&#39;s data collection practices &lpar;@anthropicai&rpar;](https://www.techmeme.com/261231/p27#a261231p27)
- - [Analysis: WhatsApp for Mac can compile a history of a user&#39;s relationships with others without reading messages; one analytics record has 198 fields per chat &lpar;Symbolic Software&rpar;](https://www.techmeme.com/261231/p26#a261231p26)
- - [DNI Jay Clayton says the signatories of the White House&#39;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety &lpar;Ashley Gold/Semafor&rpar;](https://www.techmeme.com/261231/p25#a261231p25)<!-- TECH:END -->
+ - [If the rumors are true, Apple&#39;s 2027 will be far more exciting than 2026](https://appleinsider.com/articles/27/01/01/if-the-rumors-are-true-apples-2027-will-be-far-more-exciting-than-2026?utm_source=rss)
+ - [Some US data center developers are offering cash payments and &quot;rebates&quot; to residents to back their projects, as well as hiring &quot;local liaisons&quot; to persuade them &lpar;Zehra Munir/Financial Times&rpar;](https://www.techmeme.com/270101/p7#a270101p7)
+ - [Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain](https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
