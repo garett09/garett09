@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [Educational](http://9gag.com/gag/aRLQd8q)
- - 🚯 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
- - 🚯 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
+ - 🚖 [What would it be?](http://9gag.com/gag/aoWz7MA)
+ - 🚯 [Educational](http://9gag.com/gag/aRLQd8q)
+ - 🚯 [It&#39;s almost midnight.](http://9gag.com/gag/avW0jgO)<!-- MEMES:END -->
 
 --- 
 
