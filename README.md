@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [If the rumors are true, Apple&#39;s 2027 will be far more exciting than 2026](https://appleinsider.com/articles/27/01/01/if-the-rumors-are-true-apples-2027-will-be-far-more-exciting-than-2026?utm_source=rss)
- - [Some US data center developers are offering cash payments and &quot;rebates&quot; to residents to back their projects, as well as hiring &quot;local liaisons&quot; to persuade them &lpar;Zehra Munir/Financial Times&rpar;](https://www.techmeme.com/270101/p7#a270101p7)
- - [Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain](https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein)<!-- TECH:END -->
+ - [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/270101/p14#a270101p14)
+ - [Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/)
+ - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
