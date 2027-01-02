@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/270101/p14#a270101p14)
- - [Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/)
- - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)<!-- TECH:END -->
+ - [Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 &lpar;Robert D. McFadden/New York Times&rpar;](https://www.techmeme.com/270101/p18#a270101p18)
+ - [Tech analyst Dan Wang reflects on becoming &quot;illegible&quot; to AI, resisting the handover of power to AI, China&#39;s tech boom amid a weak economy, US dynamism, more &lpar;Dan Wang&rpar;](https://www.techmeme.com/270101/p17#a270101p17)
+ - [Google quietly hikes Pixel 11 prices by up to $350!](https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
