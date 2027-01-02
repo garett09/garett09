@@ -147,9 +147,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Memes of the hour
 
 <!-- MEMES:START -->
- - 🚖 [What would it be?](http://9gag.com/gag/aoWz7MA)
- - 🚯 [Cat&#39;s in the cradle &amp; the silver spoon...](http://9gag.com/gag/aqRmEvL)
- - 🚯 [What would it be?](http://9gag.com/gag/aoWz7MA)<!-- MEMES:END -->
+ - 🚖 [Golf date](http://9gag.com/gag/a785YVr)
+ - 🚯 [What would it be?](http://9gag.com/gag/aoWz7MA)
+ - 🚯 [Time to bring this gem back](http://9gag.com/gag/a9zdgg6)<!-- MEMES:END -->
 
 --- 
 
