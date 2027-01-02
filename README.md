@@ -140,9 +140,9 @@ while(dev.isCoding() && dev.isStuck())
 ### 📣 Tech news for the hour
 
 <!-- TECH:START -->
- - [Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 &lpar;Robert D. McFadden/New York Times&rpar;](https://www.techmeme.com/270101/p18#a270101p18)
- - [Tech analyst Dan Wang reflects on becoming &quot;illegible&quot; to AI, resisting the handover of power to AI, China&#39;s tech boom amid a weak economy, US dynamism, more &lpar;Dan Wang&rpar;](https://www.techmeme.com/270101/p17#a270101p17)
- - [Google quietly hikes Pixel 11 prices by up to $350!](https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/)<!-- TECH:END -->
+ - [6 Best Gaming Monitors We Wholeheartedly Recommend Right Now](https://www.wired.com/story/best-gaming-monitors/)
+ - [A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean&#39;s Discovery Loop, valued at ~$10B after a $1.2B seed &lpar;Jagmeet Singh/TechCrunch&rpar;](https://www.techmeme.com/270102/p5#a270102p5)
+ - [Exoskeletons Are Coming for Your Knees](https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/)<!-- TECH:END -->
 
 ### 📣 Memes of the hour
 
